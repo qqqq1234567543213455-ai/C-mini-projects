@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "лаба6": {
+      "commandName": "Project",
+      "nativeDebugging": true
+    }
+  }
+}

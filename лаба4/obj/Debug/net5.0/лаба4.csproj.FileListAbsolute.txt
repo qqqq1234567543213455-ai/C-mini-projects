@@ -1,0 +1,15 @@
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба4\bin\Debug\net5.0\лаба4.exe
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба4\bin\Debug\net5.0\лаба4.deps.json
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба4\bin\Debug\net5.0\лаба4.runtimeconfig.json
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба4\bin\Debug\net5.0\лаба4.runtimeconfig.dev.json
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба4\bin\Debug\net5.0\лаба4.dll
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба4\bin\Debug\net5.0\ref\лаба4.dll
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба4\bin\Debug\net5.0\лаба4.pdb
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба4\obj\Debug\net5.0\лаба4.GeneratedMSBuildEditorConfig.editorconfig
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба4\obj\Debug\net5.0\лаба4.AssemblyInfoInputs.cache
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба4\obj\Debug\net5.0\лаба4.AssemblyInfo.cs
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба4\obj\Debug\net5.0\лаба4.csproj.CoreCompileInputs.cache
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба4\obj\Debug\net5.0\лаба4.dll
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба4\obj\Debug\net5.0\ref\лаба4.dll
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба4\obj\Debug\net5.0\лаба4.pdb
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба4\obj\Debug\net5.0\лаба4.genruntimeconfig.cache

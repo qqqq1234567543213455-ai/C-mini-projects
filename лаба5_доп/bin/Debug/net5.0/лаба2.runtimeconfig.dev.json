@@ -1,0 +1,8 @@
+{
+  "runtimeOptions": {
+    "additionalProbingPaths": [
+      "C:\\Users\\snachi\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\snachi\\.nuget\\packages"
+    ]
+  }
+}

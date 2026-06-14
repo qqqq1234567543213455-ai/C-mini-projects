@@ -1,0 +1,20 @@
+﻿  classs.cpp
+  mak_povis_9.cpp
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба9\binary_tree.cpp(34,11): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба9\binary_tree.cpp(13): message : во время компиляции функции-члена класс шаблон "void binary_tree<int>::class_ptr::find_path(int,std::string *)"
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба9\binary_tree.cpp(97): message : выполняется компиляция ссылки на экземпляр шаблон функции "void binary_tree<int>::class_ptr::find_path(int,std::string *)"
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба9\binary_tree.cpp(91): message : выполняется компиляция ссылки на экземпляр класс шаблон функции "binary_tree<int>::class_ptr"
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба9\binary_tree.cpp(89): message : во время компиляции функции-члена класс шаблон "void binary_tree<int>::InsertAt(T,int)"
+          with
+          [
+              T=int
+          ]
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба9\mak_povis_9.cpp(36): message : выполняется компиляция ссылки на экземпляр шаблон функции "void binary_tree<int>::InsertAt(T,int)"
+          with
+          [
+              T=int
+          ]
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба9\mak_povis_9.cpp(35): message : выполняется компиляция ссылки на экземпляр класс шаблон функции "binary_tree<int>"
+D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба9\binary_tree.cpp(37,1): warning C4244: -=: преобразование "double" в "int", возможна потеря данных
+  Создание кода...
+  mak_povis_9.vcxproj -> D:\Рабочий стол\сданы\5 семестр\з Techpr\лабы повис 2 семак\лаба9\Debug\mak_povis_9.exe
